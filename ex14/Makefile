@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: lbuscaro <lbuscaro@student.42.fr>          +#+  +:+       +#+         #
+#    By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/04/07 15:09:01 by lbuscaro          #+#    #+#              #
-#    Updated: 2026/05/07 11:49:37 by lbuscaro         ###   ########.fr        #
+#    Updated: 2026/05/07 17:12:00 by lbuscaro         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -31,7 +31,7 @@ SRC := $(addprefix $(SRC_DIR)/,$(FILES))
 OBJ := $(addprefix $(BUILD_DIR)/,$(FILES:.cpp=.o))
 
 # Rules
-all: $(NAME)
+all: file.txt $(NAME)
 
 $(NAME): $(OBJ)
 	$(CXX) $(CXXFLAGS) $(OBJ) -o $(NAME)
@@ -49,9 +49,21 @@ clean:
 	$(RM) $(BUILD_DIR)
 
 fclean: clean
-	$(RM) $(NAME)
-	$(RM) *.replace
+	$(RM) $(NAME) *.replace file.txt
 
 re: fclean all
 
+file.txt:
+	@echo "My evaluator is username\n\
+\n\
+username is doing an amazing evaluation.\n\
+\n\
+This is to show username that this function works\n\
+perfectly when the string to replace is on the\n\
+beginning, on the end, and also when repeates on\n\
+the same line.\n\
+\n\
+username: 'great function lbuscaro, i am username,\n\
+and you are aproved on CPP 01.'" > file.txt
+	
 .PHONY: all clean fclean re debug
