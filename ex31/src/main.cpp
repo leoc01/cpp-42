@@ -6,11 +6,10 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 10:51:37 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/29 17:27:32 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/06/30 20:08:07 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ClapTrap.hpp"
 #include "ScavTrap.hpp"
 
 int	main( void ) {
@@ -18,12 +17,16 @@ int	main( void ) {
 	ScavTrap a("Alice");
 	ScavTrap b("Bob");
 	ScavTrap c(a);
-	ScavTrap& j = u;
 	
-	a.attack("Bob");
-	b.takeDamage(20);	
-	b.beRepaired(20);
 	b.guardGate();
+	for (int i = 0; i <= 6; i++)
+	{
+		std::cout	<< "\nRound " << i + 1 << ":\n";
+		a.attack("Bob");
+		b.takeDamage(20);	
+		b.beRepaired(5);
+	}
+	std::cout	<< "\n";
 
 	return (0);
 }

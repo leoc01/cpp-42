@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:58:58 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/29 16:10:14 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/06/30 17:20:57 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,8 +62,11 @@ ClapTrap &ClapTrap::operator=( const ClapTrap &rhs ) {
 
 void ClapTrap::attack( const std::string &target ) {
 
-	if (_energy == 0)
+	if (_energy == 0 || _hit_points == 0)
+	{
+		std::cout	<< _name << " is unable to attack!\n";
 		return ;
+	}
 
 	_energy--;
 	
@@ -84,11 +87,14 @@ void ClapTrap::takeDamage( unsigned int amount ) {
 
 void ClapTrap::beRepaired( unsigned int amount ) {
 
-	if (_energy == 0)
+	if (_energy == 0 || _hit_points == 0)
+	{
+		std::cout	<< _name << " is unable to repair!\n";
 		return ;
+	}
 	
-	_hit_points += amount;
 	_energy--;
+	_hit_points += amount;
 	
 	std::cout	<< "Claptrap " << _name << " recovered " << amount
 				<< " hit points!\n";

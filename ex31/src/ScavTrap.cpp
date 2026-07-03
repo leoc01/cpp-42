@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:58:58 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/29 16:10:53 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/06/30 17:05:42 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,8 +52,11 @@ ScavTrap &ScavTrap::operator=( const ScavTrap &rhs ) {
 
 void ScavTrap::attack( const std::string &target ) {
 
-	if (ClapTrap::_energy == 0)
+	if (ClapTrap::_energy == 0 || ClapTrap::_hit_points == 0)
+	{
+		std::cout	<< _name << " is unable to attack!\n";
 		return ;
+	}
 
 	ClapTrap::_energy--;
 	
@@ -62,6 +65,12 @@ void ScavTrap::attack( const std::string &target ) {
 }
 
 void ScavTrap::guardGate() {
+
+	if (ClapTrap::_energy == 0 || ClapTrap::_hit_points == 0)
+	{
+		std::cout	<< _name << " is unable to get into Gate Keeper mode!\n";
+		return ;
+	}
 
 	std::cout	<< "ScavTrap " << _name << " is now in Gate keeper mode!\n";
 }

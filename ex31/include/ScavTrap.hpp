@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:35:27 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/29 16:00:44 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/06/30 15:08:24 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,16 +29,6 @@ public:
 
 	void attack( const std::string &target );
 	void guardGate();
-	// void takeDamage( unsigned int amount );
-	// void beRepaired( unsigned int amount );
-
-
-// private:
-
-// 	std::string		_name;
-// 	unsigned int	_hit_points;
-// 	unsigned int	_energy;
-// 	unsigned int	_damage;
 	
 };
 

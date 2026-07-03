@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 10:51:37 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/29 14:26:25 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/06/30 12:27:02 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,14 @@ int	main( void ) {
 	ClapTrap c(a);
 	u = b;
 	
-	a.attack("Bob");
-	b.takeDamage(0);
-	b.beRepaired(0);
+	for (int i = 0; i <= 10; i++)
+	{
+		std::cout << "\nRound: " << i + 1 << "\n";
+		a.attack("Bob");
+		if (i < 10)
+			b.takeDamage(0);
+		b.beRepaired(0);
+	}
+	std::cout << "\n";
 	return (0);
 }
