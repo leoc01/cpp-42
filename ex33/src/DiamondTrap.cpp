@@ -27,7 +27,7 @@ DiamondTrap::DiamondTrap( const std::string &name ) : ClapTrap(name + "_clap_tra
 	_hit_points = FragTrap::_hit_points;
 	_energy = ScavTrap::_energy;
 	_damage = FragTrap::_damage;
-	std::cout << _hit_points << "\n" << _energy << "\n" << _damage << "\n";
+	std::cout << _hit_points << "\n" << ScavTrap::_energy << "\n" << _damage << "\n";
 
 	std::cout	<< "DiamondTrap " << _name << " has spawned!\n";
 }	
