@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:58:58 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/30 21:03:15 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/12/08 17:59:29 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 ScavTrap::ScavTrap() : ClapTrap() {
 
-	_hit_points = 100;
-	_energy = 50;
-	_damage = 20;
+	_hit_points	= 100;
+	_energy		= 50;
+	_damage		= 20;
 
 	std::cout	<< "Scavtrap " << _name << " has spawned!\n";
 }
 
 ScavTrap::ScavTrap( const std::string &name ) : ClapTrap(name) {
 
-	_hit_points = 100;
-	_energy = 50;
-	_damage = 20;
+	_hit_points	= 100;
+	_energy		= 50;
+	_damage		= 20;
 
 	std::cout	<< "Scavtrap " << _name << " has spawned!\n";
 }

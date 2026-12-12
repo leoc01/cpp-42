@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:35:27 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/25 11:54:22 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/12/07 15:02:38 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,11 +24,11 @@ public:
 	ClapTrap( const ClapTrap &other );
 	~ClapTrap();
 
-	ClapTrap &operator=( const ClapTrap &rhs );
+	ClapTrap	&operator=( const ClapTrap &rhs );
 
-	void attack( const std::string &target );
-	void takeDamage( unsigned int amount );
-	void beRepaired( unsigned int amount );
+	void		attack( const std::string &target );
+	void		takeDamage( unsigned int amount );
+	void		beRepaired( unsigned int amount );
 
 
 private:

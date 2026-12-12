@@ -6,17 +6,17 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 10:51:37 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/30 20:08:07 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/12/07 15:41:31 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ScavTrap.hpp"
 
 int	main( void ) {
-	ScavTrap u;
-	ScavTrap a("Alice");
-	ScavTrap b("Bob");
-	ScavTrap c(a);
+	ScavTrap	u;
+	ScavTrap	a("Alice");
+	ScavTrap	b("Bob");
+	ScavTrap	c(a);
 	
 	b.guardGate();
 	for (int i = 0; i <= 6; i++)

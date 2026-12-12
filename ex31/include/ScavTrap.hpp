@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:35:27 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/30 15:08:24 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/12/07 15:40:20 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,10 +25,10 @@ public:
 	ScavTrap( const ScavTrap &other );
 	~ScavTrap();
 
-	ScavTrap &operator=( const ScavTrap &rhs );
+	ScavTrap	&operator=( const ScavTrap &rhs );
 
-	void attack( const std::string &target );
-	void guardGate();
+	void		attack( const std::string &target );
+	void		guardGate();
 	
 };
 

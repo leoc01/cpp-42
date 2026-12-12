@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 15:54:22 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/11/28 17:01:33 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/12/07 15:01:53 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ Dog::~Dog()
 	std::cout	<< "It is time, ";
 }
 
-Dog	&Dog::operator= ( const Dog& rhs )
+Dog		&Dog::operator= ( const Dog& rhs )
 {
 	if (this != &rhs)
 	{

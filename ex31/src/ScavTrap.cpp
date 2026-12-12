@@ -6,7 +6,7 @@
 /*   By: lbuscaro <lbuscaro@student.42porto.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 09:58:58 by lbuscaro          #+#    #+#             */
-/*   Updated: 2026/06/30 17:05:42 by lbuscaro         ###   ########.fr       */
+/*   Updated: 2026/12/08 17:56:49 by lbuscaro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 ScavTrap::ScavTrap() : ClapTrap() {
 
-	_hit_points = 100;
-	_energy = 50;
-	_damage = 20;
+	_hit_points	= 100;
+	_energy		= 50;
+	_damage		= 20;
 
 	std::cout	<< "Scavtrap " << _name << " has spawned!\n";
 }
 
 ScavTrap::ScavTrap( const std::string &name ) : ClapTrap(name) {
 
-	_hit_points = 100;
-	_energy = 50;
-	_damage = 20;
+	_hit_points	= 100;
+	_energy		= 50;
+	_damage		= 20;
 
 	std::cout	<< "Scavtrap " << _name << " has spawned!\n";
 }
@@ -52,9 +52,17 @@ ScavTrap &ScavTrap::operator=( const ScavTrap &rhs ) {
 
 void ScavTrap::attack( const std::string &target ) {
 
-	if (ClapTrap::_energy == 0 || ClapTrap::_hit_points == 0)
+	if (_energy == 0 || _hit_points == 0)
 	{
-		std::cout	<< _name << " is unable to attack!\n";
+		std::cout	<< _name << " is unable to attack, he is ";
+		if (_hit_points == 0)
+		{
+			std::cout	<< "dead!\n";
+		}
+		else
+		{
+			std::cout	<< "wihout energy!\n";
+		}
 		return ;
 	}
 
@@ -66,9 +74,9 @@ void ScavTrap::attack( const std::string &target ) {
 
 void ScavTrap::guardGate() {
 
-	if (ClapTrap::_energy == 0 || ClapTrap::_hit_points == 0)
+	if (ClapTrap::_hit_points == 0)
 	{
-		std::cout	<< _name << " is unable to get into Gate Keeper mode!\n";
+		std::cout	<< _name << " is unable to get into Gate Keeper mode, he is dead!\n";
 		return ;
 	}
 
